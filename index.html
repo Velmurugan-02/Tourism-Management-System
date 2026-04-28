@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tourism Package Management – Explore India</title>
+  <meta name="description" content="Browse and book premium Indian tour packages. Explore Goa, Manali, Kerala, Rajasthan, Ladakh, and more with the best travel deals." />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/packages.css" />
+</head>
+<body>
+
+  <!-- ── Header ── -->
+  <header class="header">
+    <nav class="nav container">
+      <a href="index.html" class="nav-logo">
+        &#9992; <span>Tour<b>India</b></span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="active" id="nav-home">Home</a>
+        <a href="my-bookings.html" id="nav-bookings">My Bookings</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ── Hero ── -->
+  <section class="hero">
+    <div class="container">
+      <h1>Explore Incredible India</h1>
+      <p>Discover handpicked tour packages across the most beautiful destinations in India.</p>
+      <div class="hero-search">
+        <input
+          type="text"
+          id="search-input"
+          placeholder="Search by destination or package name…"
+          autocomplete="off"
+        />
+        <button id="search-btn">Search</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Filter Bar ── -->
+  <section class="filter-section">
+    <div class="container">
+      <div class="filter-bar">
+        <div class="category-tabs" id="category-tabs">
+          <button class="tab-btn active" data-category="All">All</button>
+          <button class="tab-btn" data-category="Beach">🏖 Beach</button>
+          <button class="tab-btn" data-category="Mountain">⛰ Mountain</button>
+          <button class="tab-btn" data-category="Adventure">🧗 Adventure</button>
+          <button class="tab-btn" data-category="Cultural">🏛 Cultural</button>
+          <button class="tab-btn" data-category="Nature">🌿 Nature</button>
+        </div>
+        <select class="sort-select" id="sort-select">
+          <option value="default">Sort: Default</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+          <option value="duration-asc">Duration: Shortest First</option>
+          <option value="duration-desc">Duration: Longest First</option>
+          <option value="rating-desc">Rating: Highest First</option>
+        </select>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── Packages ── -->
+  <main class="page-content">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Tour Packages</h2>
+        <span class="section-count" id="package-count"></span>
+      </div>
+      <div class="packages-grid" id="packages-grid">
+        <!-- Cards injected by app.js -->
+      </div>
+      <div class="no-results" id="no-results" style="display:none;">
+        <div style="font-size:40px;">🔍</div>
+        <p>No packages found for your search. Try a different keyword or filter.</p>
+      </div>
+    </div>
+  </main>
+
+  <!-- ── Detail Modal ── -->
+  <div class="modal-overlay" id="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-title-el">
+    <div class="modal" id="modal">
+      <div class="modal-img">
+        <img id="modal-img" src="" alt="" />
+      </div>
+      <button class="modal-close" id="modal-close" aria-label="Close">&times;</button>
+      <div class="modal-body">
+        <div class="modal-header">
+          <div>
+            <h2 class="modal-title" id="modal-title-el"></h2>
+            <p class="modal-dest" id="modal-dest"></p>
+          </div>
+          <div class="modal-price" id="modal-price"></div>
+        </div>
+        <p class="modal-desc" id="modal-desc"></p>
+
+        <div class="modal-grid">
+          <div class="modal-info-item">
+            <strong id="modal-duration"></strong>Duration
+          </div>
+          <div class="modal-info-item">
+            <strong id="modal-group"></strong>Group Size
+          </div>
+          <div class="modal-info-item">
+            <strong id="modal-slots"></strong>Available Slots
+          </div>
+          <div class="modal-info-item">
+            <strong id="modal-rating"></strong>Rating
+          </div>
+        </div>
+
+        <p class="modal-section-title">Highlights</p>
+        <div class="modal-tags" id="modal-highlights"></div>
+
+        <p class="modal-section-title">What's Included</p>
+        <div class="modal-tags" id="modal-included"></div>
+
+        <div class="modal-actions">
+          <a href="#" class="btn btn-primary btn-lg" id="modal-book-btn">Book Now</a>
+          <button class="btn btn-outline" id="modal-close-btn">Close</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ── Footer ── -->
+  <footer class="footer">
+    <p>&copy; 2026 <span>TourIndia</span>. All rights reserved. | Plan your next adventure with us.</p>
+  </footer>
+
+  <script src="js/data/packages.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

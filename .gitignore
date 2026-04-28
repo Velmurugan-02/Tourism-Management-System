@@ -1,0 +1,22 @@
+# Node / npm
+node_modules/
+npm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor directories
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Environment files
+.env
+.env.local
+
+# Build outputs (not applicable here but good practice)
+dist/
+build/
